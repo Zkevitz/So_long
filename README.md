@@ -110,8 +110,6 @@ Every move increments a counter displayed in the terminal.
 ## 📚 Resources
 
 - [miniLibX Documentation](https://harm-smits.github.io/42docs/libs/minilibx/getting_started.html)
-- [42 Docs](https://harm-smits.github.io/42docs/)
-
 ---
 
 ## 👤 Author
